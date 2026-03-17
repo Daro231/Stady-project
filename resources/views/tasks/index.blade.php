@@ -15,12 +15,23 @@
                         <thead>
                             <tr>
                                 {{-- <th>ID</th> --}}
-                                <th>Name</th>
-                                <th>Icon</th>
-                                <th>Action</th>
+                                <th>Tille</th>
+                                <th>Description</th>
+                                <th>Category</th>
+                                
                                 
                             </tr>
-                        </thead>                        
+                        </thead>     
+                        <tbody>
+                            @foreach ($tasks as $task)
+                                <tr>
+                                    {{-- <td>{{ $task->id }}</td> --}}
+                                    <td>{{ $task->title }}</td>
+                                    <td>{{ $task->description }}</td>
+                                    <td>{{ $task->category->name }}</td>
+                                </tr>
+                            @endforeach
+                        </tbody>                   
                     </table>
                 </div>
             </div>

@@ -17,10 +17,14 @@ class User extends Authenticatable
      *
      * @var list<string>
      */
+    // Models/User.php
     protected $fillable = [
         'name',
         'email',
         'password',
+        'isAdmin',
+        'phone',
+        'address',
     ];
 
     /**
